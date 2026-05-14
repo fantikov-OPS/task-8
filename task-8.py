@@ -105,11 +105,22 @@ def is_power_n(k, n):
         t //= n
     return t == 1
 
+def search_elem(arrayy):
+    num_1 = []
+    num_2 = []
+    for val in arrayy:
+        if val>0:
+            num_1.append(val)
+        else:
+            num_2.append(val)
+    return num_1, num_2
+   # return [val for val in arrayy if val > 0], [val for val in arrayy if val < 0]
+    
 def main():
-    N = 3
-    ten_nums = [1, 3, 9, 27, 10, 81, 5, 30, 243, 15]
-    powers_of_N = sum(1 for x in ten_nums if is_power_n(x, N))
-    print(powers_of_N)
+    A = [1, 3, -2, -3]
+    num1,num2 = search_elem(A)
+    print(f'Положительные {sum(num1)}, Отрицательные {sum(num2)}')
+
 
 if __name__ == '__main__':
     main()
