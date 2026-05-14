@@ -110,17 +110,6 @@ def main():
     ten_nums = [1, 3, 9, 27, 10, 81, 5, 30, 243, 15]
     powers_of_N = sum(1 for x in ten_nums if is_power_n(x, N))
     print(powers_of_N)
-    #A,B,C = -5, 1, 6
-    #D = search_D(A,B,C)
-    #contt = count_throot(D)
-    #if contt == 2:
-    #    one, two = search_two(B,A)
-    #    print(f'one - {one}, two {two}')
-    #elif contt == 0:
-    #    one = search_one(B,A)
-    #    print(f'One - {one}')
-    #else:
-    #    print(None)
 
 if __name__ == '__main__':
     main()
